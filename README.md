@@ -28,6 +28,8 @@ A curated list of awesome Chatbot services and resources.
 - [Bottender](https://bottender.js.org/) - an open-source chatbot framework in NodeJS
 - [Rasa Talk](https://github.com/jackdh/RasaTalk) - GUI supported open-source chatbot framework built over Rasa.
 
+- [yoio](https://github.com/bitchballout/yoio-bot) - Brazilian open-source rule-based chatbot for Android with no AI/LLM, learning from conversation and searching public sources.
+
 ## Services
 
 ### Chatbot design
