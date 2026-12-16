@@ -61,6 +61,7 @@ A curated list of awesome Chatbot services and resources.
 
 ## Example projects 
 - [Facebook Messenger DevKit](https://github.com/olegakbarov/facebook-messenger-devkit) - Node.js setup for rapid development for Facebook Messenger Platform
+- [whatsapp-chatbot](https://github.com/bibinprathap/whatsapp-chatbot) - Node.js WhatsApp ordering example with SQLite carts, menu flows, and optional OpenAI tool calling.
 
 ## Chatbot Platforms and Channels
 - [Facebook messenger](https://developers.facebook.com/docs/messenger-platform)
