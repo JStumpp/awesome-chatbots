@@ -75,6 +75,7 @@ A curated list of awesome Chatbot services and resources.
 - Kik
 - Line
 - [IBM Bot Asset Exchange](https://developer.ibm.com/code/exchanges/bots/)
+- [Momentum AI Managed Agents](https://agents.needmomentum.com) - Managed 24/7 AI operators for inbound lead response, qualification, booking, and CRM workflow automation with human approval gates.
 
 ## Personal Assistants
 - [Apple Siri](https://www.apple.com/ios/siri/)
