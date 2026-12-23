@@ -84,6 +84,7 @@ A curated list of awesome Chatbot services and resources.
 - [Viv](http://viv.ai/) - Promising artificial intelligence platform
 - [Magic](https://getmagic.com/) - Text to get anything ondemand
 - [Sensay](https://www.sensay.it/) - Instantly connect with a real human whenever you need advice or inspiration.
+- [PTALK](https://en.ptalkai.com/) - AI voice hardware OEM/ODM platform and multilingual conversational smart devices across nine languages, including interactive AI toys, audio guides, the Wi-Fi PTALKALLRUN AI Photo Frame, and the Yibobo 4G AI Pocket Translator.
 
 ## Chatbots
 - [Botlist](https://botlist.co/) - An App Store For Bots
