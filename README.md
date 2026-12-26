@@ -27,6 +27,7 @@ A curated list of awesome Chatbot services and resources.
 - [BotPress](https://botpress.io/) - Botpress is an on-prem, open-source bot building platform for businesses
 - [Bottender](https://bottender.js.org/) - an open-source chatbot framework in NodeJS
 - [Rasa Talk](https://github.com/jackdh/RasaTalk) - GUI supported open-source chatbot framework built over Rasa.
+- [umbot](https://github.com/max36895/umbot) - TypeScript framework for chatbots and voice skills (Telegram, VK, MAX, Yandex Alice and more via adapters) with shared logic, forms and offline testing.
 
 ## Services
 
