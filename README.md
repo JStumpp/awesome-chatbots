@@ -44,6 +44,7 @@ A curated list of awesome Chatbot services and resources.
 - [Chatfuel](https://chatfuel.com/) - Build a Facebook bot without coding
 - [m.io](https://m.io) - Enterprise bots for Slack, HipChat and Skype
 - [TuringRobot](http://www.tuling123.com/) - Platform for AI robots and AI robot OS
+- [Evolve Talk](https://shortsevolve.com/talk/) - 24/7 multilingual reply chat with live 1:1 translation in 15 languages for field sales teams.
 
 ### Messaging services
 - [msg.ai](http://msg.ai/) - AI for Conversational Commerce
